@@ -1,0 +1,358 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-23T00:00:00+00:00"
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "agent:planner-agent",
+      "name": "planner-agent",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "ais:kind",
+          "value": "agent"
+        },
+        {
+          "name": "ais:credential_created",
+          "value": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "name": "ais:rotation_days",
+          "value": "1"
+        },
+        {
+          "name": "ais:rotation_automated",
+          "value": "true"
+        },
+        {
+          "name": "ais:scopes_granted",
+          "value": "crm.read tickets.read"
+        },
+        {
+          "name": "ais:scopes_used_90d",
+          "value": "crm.read tickets.read"
+        },
+        {
+          "name": "ais:owner",
+          "value": "platform-team@corp.example"
+        },
+        {
+          "name": "ais:backup_owner",
+          "value": "sre-oncall@corp.example"
+        },
+        {
+          "name": "ais:logging",
+          "value": "full"
+        },
+        {
+          "name": "ais:data_sensitivity",
+          "value": "internal"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "agent:tool-agent",
+      "name": "tool-agent",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "ais:kind",
+          "value": "agent"
+        },
+        {
+          "name": "ais:credential_created",
+          "value": "2026-11-20T00:00:00+00:00"
+        },
+        {
+          "name": "ais:rotation_days",
+          "value": "30"
+        },
+        {
+          "name": "ais:rotation_automated",
+          "value": "true"
+        },
+        {
+          "name": "ais:scopes_granted",
+          "value": "crm.read crm.export files.read"
+        },
+        {
+          "name": "ais:scopes_used_90d",
+          "value": "crm.read files.read"
+        },
+        {
+          "name": "ais:owner",
+          "value": "automation-team@corp.example"
+        },
+        {
+          "name": "ais:logging",
+          "value": "partial"
+        },
+        {
+          "name": "ais:data_sensitivity",
+          "value": "confidential"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "agent:saas-agent",
+      "name": "saas-agent",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "ais:kind",
+          "value": "agent"
+        },
+        {
+          "name": "ais:credential_created",
+          "value": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "name": "ais:rotation_days",
+          "value": "1"
+        },
+        {
+          "name": "ais:rotation_automated",
+          "value": "true"
+        },
+        {
+          "name": "ais:scopes_granted",
+          "value": "crm.read"
+        },
+        {
+          "name": "ais:scopes_used_90d",
+          "value": "crm.read"
+        },
+        {
+          "name": "ais:owner",
+          "value": "crm-team@corp.example"
+        },
+        {
+          "name": "ais:backup_owner",
+          "value": "platform-team@corp.example"
+        },
+        {
+          "name": "ais:logging",
+          "value": "full"
+        },
+        {
+          "name": "ais:data_sensitivity",
+          "value": "confidential"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "agent:payroll-assistant",
+      "name": "payroll-assistant",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "ais:kind",
+          "value": "agent"
+        },
+        {
+          "name": "ais:credential_created",
+          "value": "2025-11-03T00:00:00+00:00"
+        },
+        {
+          "name": "ais:rotation_automated",
+          "value": "false"
+        },
+        {
+          "name": "ais:scopes_granted",
+          "value": "payroll.read payroll.write payroll.export"
+        },
+        {
+          "name": "ais:scopes_used_90d",
+          "value": "payroll.read"
+        },
+        {
+          "name": "ais:owner",
+          "value": "hr-systems@corp.example"
+        },
+        {
+          "name": "ais:logging",
+          "value": "partial"
+        },
+        {
+          "name": "ais:data_sensitivity",
+          "value": "restricted"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "agent:legacy-rpa-bot",
+      "name": "legacy-rpa-bot",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "ais:kind",
+          "value": "agent"
+        },
+        {
+          "name": "ais:credential_created",
+          "value": "2024-06-10T00:00:00+00:00"
+        },
+        {
+          "name": "ais:rotation_automated",
+          "value": "false"
+        },
+        {
+          "name": "ais:scopes_granted",
+          "value": "erp.*"
+        },
+        {
+          "name": "ais:scopes_used_90d",
+          "value": "erp.read"
+        },
+        {
+          "name": "ais:logging",
+          "value": "none"
+        },
+        {
+          "name": "ais:data_sensitivity",
+          "value": "confidential"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "agent:marketing-writer",
+      "name": "marketing-writer",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "ais:kind",
+          "value": "agent"
+        },
+        {
+          "name": "ais:credential_created",
+          "value": "2026-09-01T00:00:00+00:00"
+        },
+        {
+          "name": "ais:rotation_days",
+          "value": "180"
+        },
+        {
+          "name": "ais:rotation_automated",
+          "value": "false"
+        },
+        {
+          "name": "ais:scopes_granted",
+          "value": "cms.read cms.write"
+        },
+        {
+          "name": "ais:scopes_used_90d",
+          "value": "cms.read cms.write"
+        },
+        {
+          "name": "ais:owner",
+          "value": "marketing@corp.example"
+        },
+        {
+          "name": "ais:logging",
+          "value": "partial"
+        },
+        {
+          "name": "ais:data_sensitivity",
+          "value": "public"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "agent:contract-reviewer",
+      "name": "contract-reviewer",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "ais:kind",
+          "value": "agent"
+        },
+        {
+          "name": "ais:credential_created",
+          "value": "2026-12-15T00:00:00+00:00"
+        },
+        {
+          "name": "ais:rotation_days",
+          "value": "30"
+        },
+        {
+          "name": "ais:rotation_automated",
+          "value": "true"
+        },
+        {
+          "name": "ais:scopes_granted",
+          "value": "docs.read"
+        },
+        {
+          "name": "ais:scopes_used_90d",
+          "value": "docs.read"
+        },
+        {
+          "name": "ais:owner",
+          "value": "legal-ops@corp.example"
+        },
+        {
+          "name": "ais:backup_owner",
+          "value": "legal-it@corp.example"
+        },
+        {
+          "name": "ais:logging",
+          "value": "none"
+        },
+        {
+          "name": "ais:data_sensitivity",
+          "value": "restricted"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "agent:invoice-matcher",
+      "name": "invoice-matcher",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "ais:kind",
+          "value": "agent"
+        },
+        {
+          "name": "ais:rotation_days",
+          "value": "90"
+        },
+        {
+          "name": "ais:rotation_automated",
+          "value": "true"
+        },
+        {
+          "name": "ais:scopes_granted",
+          "value": "erp.read erp.write"
+        },
+        {
+          "name": "ais:scopes_used_90d",
+          "value": "erp.read erp.write"
+        },
+        {
+          "name": "ais:owner",
+          "value": "finance-it@corp.example"
+        },
+        {
+          "name": "ais:logging",
+          "value": "full"
+        },
+        {
+          "name": "ais:data_sensitivity",
+          "value": "confidential"
+        }
+      ]
+    }
+  ]
+}

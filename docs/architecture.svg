@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"><title>Architecture</title><desc>Three agents call each other and the CRM. Each exchanges its token at the authorization server.</desc><defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e5f"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6673"/></marker>
+</defs><rect width="1200" height="600" rx="14" fill="#ffffff"/>
+<text x="40" y="46" font-size="24" fill="#1f2933" font-weight="700" text-anchor="start">How the project is wired</text>
+<text x="40" y="73" font-size="16" fill="#5b6673" font-weight="400" text-anchor="start">Five real HTTP services on your machine. Ports shown are for make serve.</text>
+<rect x="250" y="250" width="650" height="170" rx="14" fill="#f5f7f9" stroke="#c5ccd3" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="268" y="406" font-size="14" fill="#5b6673" font-weight="400" text-anchor="start">Agent runtime: no agent trusts another by default</text>
+<rect x="40" y="275" width="170" height="96" rx="10" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="125.0" y="307" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Employee</text>
+<text x="125.0" y="331" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle">user token</text>
+<text x="125.0" y="354" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle">sign-in simulated</text>
+<rect x="275" y="275" width="170" height="96" rx="10" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="360.0" y="307" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Planner agent</text>
+<text x="360.0" y="331" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">ais/agents.py</text>
+<text x="360.0" y="354" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">:8101</text>
+<rect x="490" y="275" width="170" height="96" rx="10" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="575.0" y="307" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Tool agent</text>
+<text x="575.0" y="331" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">ais/agents.py</text>
+<text x="575.0" y="354" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">:8102</text>
+<rect x="705" y="275" width="170" height="96" rx="10" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="790.0" y="307" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">SaaS agent</text>
+<text x="790.0" y="331" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">ais/agents.py</text>
+<text x="790.0" y="354" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">:8103</text>
+<rect x="960" y="275" width="200" height="96" rx="10" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="1060.0" y="307" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">CRM API</text>
+<text x="1060.0" y="331" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">ais/saas_api.py</text>
+<text x="1060.0" y="354" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">:8104</text>
+<path d="M210 323L273 323" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<path d="M445 323L488 323" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<path d="M660 323L703 323" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<path d="M875 323L958 323" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<rect x="275" y="120" width="600" height="72" rx="10" fill="#e3f4f0" stroke="#0b6e5f" stroke-width="2" />
+<text x="575" y="150" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Authorization server (the front desk)</text>
+<text x="575" y="175" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">ais/auth_server.py + ais/policy.py, :8100</text>
+<path d="M348 273L348 196" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<path d="M372 194L372 271" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<text x="386" y="238" font-size="14" fill="#0b6e5f" font-weight="700" text-anchor="start">pass #1</text>
+<path d="M563 273L563 196" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<path d="M587 194L587 271" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<text x="601" y="238" font-size="14" fill="#0b6e5f" font-weight="700" text-anchor="start">pass #2</text>
+<path d="M778 273L778 196" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<path d="M802 194L802 271" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<text x="816" y="238" font-size="14" fill="#0b6e5f" font-weight="700" text-anchor="start">pass #3</text>
+<rect x="960" y="440" width="200" height="76" rx="10" fill="#fff" stroke="#c5ccd3" stroke-width="1.5" />
+<text x="1060" y="472" font-size="17" fill="#1f2933" font-weight="700" text-anchor="middle">Audit log</text>
+<text x="1060" y="496" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle">who acted for whom</text>
+<path d="M1060 373L1060 437" stroke="#5b6673" stroke-width="2.2" fill="none"  marker-end="url(#m)"/>
+<rect x="40" y="470" width="860" height="92" rx="10" fill="#fff" stroke="#c5ccd3" stroke-width="1.5" />
+<text x="60" y="502" font-size="17" fill="#1f2933" font-weight="700" text-anchor="start">Separate tool: posture scorer</text>
+<text x="60" y="529" font-size="14" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">data/sample_aibom.json</text>
+<path d="M262 524L300 524" stroke="#5b6673" stroke-width="2.2" fill="none"  marker-end="url(#m)"/>
+<text x="312" y="529" font-size="14" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">ais/posture.py</text>
+<path d="M445 524L483 524" stroke="#5b6673" stroke-width="2.2" fill="none"  marker-end="url(#m)"/>
+<text x="495" y="529" font-size="15" fill="#5b6673" font-weight="400" text-anchor="start">scores and ranked fixes in outputs/</text>
+</svg>

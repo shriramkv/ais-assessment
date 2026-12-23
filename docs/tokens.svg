@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"><title>What each token contains</title><desc>Audience, scope, lifetime, bound key and actor chain at each hop.</desc><defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e5f"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6673"/></marker>
+</defs><rect width="1200" height="500" rx="14" fill="#ffffff"/>
+<text x="40" y="46" font-size="24" fill="#1f2933" font-weight="700" text-anchor="start">What is written on each pass</text>
+<text x="40" y="73" font-size="16" fill="#5b6673" font-weight="400" text-anchor="start">The user stays the same all the way through. Everything else gets narrower or more specific.</text>
+<rect x="220" y="98" width="225" height="376" rx="10" fill="#fdeceA" stroke="#b42318" stroke-width="1.8" />
+<text x="332" y="126" font-size="18" fill="#b42318" font-weight="700" text-anchor="middle">User&#x27;s token</text>
+<text x="332" y="147" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle">to planner</text>
+<rect x="455" y="98" width="225" height="376" rx="10" fill="#e3f4f0" stroke="#0b6e5f" stroke-width="1.8" />
+<text x="567" y="126" font-size="18" fill="#0b6e5f" font-weight="700" text-anchor="middle">Pass #1</text>
+<text x="567" y="147" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle">planner to tool agent</text>
+<rect x="690" y="98" width="225" height="376" rx="10" fill="#e3f4f0" stroke="#0b6e5f" stroke-width="1.8" />
+<text x="802" y="126" font-size="18" fill="#0b6e5f" font-weight="700" text-anchor="middle">Pass #2</text>
+<text x="802" y="147" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle">tool to SaaS agent</text>
+<rect x="925" y="98" width="225" height="376" rx="10" fill="#e3f4f0" stroke="#0b6e5f" stroke-width="1.8" />
+<text x="1037" y="126" font-size="18" fill="#0b6e5f" font-weight="700" text-anchor="middle">Pass #3</text>
+<text x="1037" y="147" font-size="14" fill="#5b6673" font-weight="400" text-anchor="middle">SaaS agent to CRM</text>
+<path d="M40 161L1150 161" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="40" y="180" font-size="16" fill="#1f2933" font-weight="700" text-anchor="start">User</text>
+<text x="40" y="196" font-size="12.5" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">sub</text>
+<text x="332" y="191" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">asha</text>
+<text x="567" y="191" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">asha</text>
+<text x="802" y="191" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">asha</text>
+<text x="1037" y="191" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">asha</text>
+<path d="M40 204L1150 204" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="40" y="223" font-size="16" fill="#1f2933" font-weight="700" text-anchor="start">Meant for</text>
+<text x="40" y="239" font-size="12.5" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">aud</text>
+<text x="332" y="234" font-size="15.5" fill="#1f2933" font-weight="600" text-anchor="middle">planner-agent</text>
+<text x="567" y="234" font-size="15.5" fill="#1f2933" font-weight="600" text-anchor="middle">tool-agent</text>
+<text x="802" y="234" font-size="15.5" fill="#1f2933" font-weight="600" text-anchor="middle">saas-agent</text>
+<text x="1037" y="234" font-size="15.5" fill="#1f2933" font-weight="600" text-anchor="middle">saas-crm-api</text>
+<path d="M40 247L1150 247" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="40" y="266" font-size="16" fill="#1f2933" font-weight="700" text-anchor="start">Allows</text>
+<text x="40" y="282" font-size="12.5" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">scope</text>
+<text x="332" y="277" font-size="15.5" fill="#b42318" font-weight="600" text-anchor="middle">read, export, admin</text>
+<text x="567" y="277" font-size="15.5" fill="#1f2933" font-weight="600" text-anchor="middle">crm.read</text>
+<text x="802" y="277" font-size="15.5" fill="#1f2933" font-weight="600" text-anchor="middle">crm.read</text>
+<text x="1037" y="277" font-size="15.5" fill="#1f2933" font-weight="600" text-anchor="middle">crm.read</text>
+<path d="M40 290L1150 290" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="40" y="309" font-size="16" fill="#1f2933" font-weight="700" text-anchor="start">Lifetime</text>
+<text x="40" y="325" font-size="12.5" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">exp</text>
+<text x="332" y="320" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">15 min</text>
+<text x="567" y="320" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">60 s</text>
+<text x="802" y="320" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">60 s</text>
+<text x="1037" y="320" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">60 s</text>
+<path d="M40 333L1150 333" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="40" y="352" font-size="16" fill="#1f2933" font-weight="700" text-anchor="start">Works only with</text>
+<text x="40" y="368" font-size="12.5" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">cnf</text>
+<text x="332" y="363" font-size="15.5" fill="#b42318" font-weight="400" text-anchor="middle">nothing (bearer)</text>
+<text x="567" y="363" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">planner&#x27;s key</text>
+<text x="802" y="363" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">tool agent&#x27;s key</text>
+<text x="1037" y="363" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">SaaS agent&#x27;s key</text>
+<path d="M40 376L1150 376" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="40" y="395" font-size="16" fill="#1f2933" font-weight="700" text-anchor="start">Acting now</text>
+<text x="40" y="411" font-size="12.5" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">act</text>
+<text x="332" y="406" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">nobody</text>
+<text x="567" y="406" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">planner</text>
+<text x="802" y="406" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">tool agent</text>
+<text x="1037" y="406" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">SaaS agent</text>
+<path d="M40 419L1150 419" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="40" y="438" font-size="16" fill="#1f2933" font-weight="700" text-anchor="start">Earlier actors</text>
+<text x="40" y="454" font-size="12.5" fill="#5b6673" font-weight="400" text-anchor="start" font-family="ui-monospace, DejaVu Sans Mono, Menlo, Consolas, monospace">nested act</text>
+<text x="332" y="449" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">none</text>
+<text x="567" y="449" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">none</text>
+<text x="802" y="449" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">planner</text>
+<text x="1037" y="449" font-size="15.5" fill="#1f2933" font-weight="400" text-anchor="middle">tool, planner</text>
+</svg>

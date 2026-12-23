@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"><title>The key story</title><desc>One master key handed along opens every room. Separate passes each open one door.</desc><defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e5f"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6673"/></marker>
+</defs><rect width="1200" height="760" rx="14" fill="#ffffff"/>
+<text x="40" y="48" font-size="25" fill="#b42318" font-weight="700" text-anchor="start">Before: one master key, handed along</text>
+<text x="40" y="76" font-size="17" fill="#5b6673" font-weight="400" text-anchor="start">Everyone who touches the key can open every room, and nobody knows who went in.</text>
+<circle cx="100" cy="165" r="13" fill="#1f2933"/><path d="M77 209a23 25 0 0 1 46 0z" fill="#1f2933"/>
+<text x="100" y="237" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">You</text>
+<text x="100" y="259" font-size="15" fill="#5b6673" font-weight="400" text-anchor="middle">(employee)</text>
+<path d="M138 190L267 190" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<g transform="translate(178.5 162) scale(1)" stroke="#b42318" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="8" cy="0" r="7"/><path d="M15 0H40M33 0V8M40 0V8"/></g>
+<circle cx="305" cy="165" r="13" fill="#1f2933"/><path d="M282 209a23 25 0 0 1 46 0z" fill="#1f2933"/>
+<text x="305" y="237" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Courier</text>
+<text x="305" y="259" font-size="15" fill="#5b6673" font-weight="400" text-anchor="middle">(planner agent)</text>
+<path d="M343 190L472 190" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<g transform="translate(383.5 162) scale(1)" stroke="#b42318" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="8" cy="0" r="7"/><path d="M15 0H40M33 0V8M40 0V8"/></g>
+<circle cx="510" cy="165" r="13" fill="#b42318"/><path d="M487 209a23 25 0 0 1 46 0z" fill="#b42318"/>
+<text x="510" y="237" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Helper</text>
+<text x="510" y="259" font-size="15" fill="#5b6673" font-weight="400" text-anchor="middle">(tool agent)</text>
+<text x="510" y="282" font-size="15" fill="#b42318" font-weight="700" text-anchor="middle">dishonest</text>
+<path d="M548 190L677 190" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<g transform="translate(588.5 162) scale(1)" stroke="#b42318" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="8" cy="0" r="7"/><path d="M15 0H40M33 0V8M40 0V8"/></g>
+<circle cx="715" cy="165" r="13" fill="#1f2933"/><path d="M692 209a23 25 0 0 1 46 0z" fill="#1f2933"/>
+<text x="715" y="237" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Driver</text>
+<text x="715" y="259" font-size="15" fill="#5b6673" font-weight="400" text-anchor="middle">(SaaS agent)</text>
+<path d="M753 190L900 190" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<g transform="translate(802.5 162) scale(1)" stroke="#b42318" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="8" cy="0" r="7"/><path d="M15 0H40M33 0V8M40 0V8"/></g>
+<path d="M918 125L1035 79L1152 125z" fill="#1f2933"/>
+<rect x="930" y="125" width="210" height="150" rx="0" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<rect x="944" y="167" width="54" height="107" rx="2" fill="#fdeceA" stroke="#b42318" stroke-width="2" />
+<text x="971" y="155" font-size="14" fill="#1f2933" font-weight="600" text-anchor="middle">Study</text>
+<text x="971" y="227" font-size="13" fill="#b42318" font-weight="700" text-anchor="middle">open</text>
+<rect x="1008" y="167" width="54" height="107" rx="2" fill="#fdeceA" stroke="#b42318" stroke-width="2" />
+<text x="1035" y="155" font-size="14" fill="#1f2933" font-weight="600" text-anchor="middle">Safe</text>
+<text x="1035" y="227" font-size="13" fill="#b42318" font-weight="700" text-anchor="middle">open</text>
+<rect x="1072" y="167" width="54" height="107" rx="2" fill="#fdeceA" stroke="#b42318" stroke-width="2" />
+<text x="1099" y="155" font-size="14" fill="#1f2933" font-weight="600" text-anchor="middle">Office</text>
+<text x="1099" y="227" font-size="13" fill="#b42318" font-weight="700" text-anchor="middle">open</text>
+<path d="M510 300V335H1035V285" stroke="#b42318" stroke-width="2.2" stroke-dasharray="7 5" fill="none" marker-end="url(#b)"/>
+<text x="772" y="325" font-size="16" fill="#b42318" font-weight="700" text-anchor="middle">uses the same key to walk into every room</text>
+<text x="40" y="428" font-size="25" fill="#0b6e5f" font-weight="700" text-anchor="start">After: a separate pass at every step</text>
+<text x="40" y="456" font-size="17" fill="#5b6673" font-weight="400" text-anchor="start">Each pass names one holder, fits one stop, covers one task and expires in a minute.</text>
+<circle cx="100" cy="545" r="13" fill="#1f2933"/><path d="M77 589a23 25 0 0 1 46 0z" fill="#1f2933"/>
+<text x="100" y="617" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">You</text>
+<text x="100" y="639" font-size="15" fill="#5b6673" font-weight="400" text-anchor="middle">(employee)</text>
+<path d="M138 570L267 570" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<g transform="translate(178.5 542) scale(1)" stroke="#5b6673" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="8" cy="0" r="7"/><path d="M15 0H40M33 0V8M40 0V8"/></g>
+<text x="202.5" y="596" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">stays here</text>
+<circle cx="305" cy="545" r="13" fill="#1f2933"/><path d="M282 589a23 25 0 0 1 46 0z" fill="#1f2933"/>
+<text x="305" y="617" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Courier</text>
+<text x="305" y="639" font-size="15" fill="#5b6673" font-weight="400" text-anchor="middle">(planner agent)</text>
+<path d="M343 570L472 570" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<rect x="375.5" y="522" width="58" height="34" rx="5" fill="#fff" stroke="#0b6e5f" stroke-width="2" />
+<circle cx="388.5" cy="539" r="5.5" fill="#0b6e5f"/>
+<text x="413.5" y="545" font-size="16" fill="#0b6e5f" font-weight="700" text-anchor="middle">#1</text>
+<circle cx="510" cy="545" r="13" fill="#b42318"/><path d="M487 589a23 25 0 0 1 46 0z" fill="#b42318"/>
+<text x="510" y="617" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Helper</text>
+<text x="510" y="639" font-size="15" fill="#5b6673" font-weight="400" text-anchor="middle">(tool agent)</text>
+<text x="510" y="662" font-size="15" fill="#b42318" font-weight="700" text-anchor="middle">still dishonest, but holds only narrow passes</text>
+<path d="M548 570L677 570" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<rect x="580.5" y="522" width="58" height="34" rx="5" fill="#fff" stroke="#0b6e5f" stroke-width="2" />
+<circle cx="593.5" cy="539" r="5.5" fill="#0b6e5f"/>
+<text x="618.5" y="545" font-size="16" fill="#0b6e5f" font-weight="700" text-anchor="middle">#2</text>
+<circle cx="715" cy="545" r="13" fill="#1f2933"/><path d="M692 589a23 25 0 0 1 46 0z" fill="#1f2933"/>
+<text x="715" y="617" font-size="18" fill="#1f2933" font-weight="700" text-anchor="middle">Driver</text>
+<text x="715" y="639" font-size="15" fill="#5b6673" font-weight="400" text-anchor="middle">(SaaS agent)</text>
+<path d="M753 570L900 570" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<rect x="794.5" y="522" width="58" height="34" rx="5" fill="#fff" stroke="#0b6e5f" stroke-width="2" />
+<circle cx="807.5" cy="539" r="5.5" fill="#0b6e5f"/>
+<text x="832.5" y="545" font-size="16" fill="#0b6e5f" font-weight="700" text-anchor="middle">#3</text>
+<path d="M918 505L1035 459L1152 505z" fill="#1f2933"/>
+<rect x="930" y="505" width="210" height="150" rx="0" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<rect x="944" y="547" width="54" height="107" rx="2" fill="#e3f4f0" stroke="#0b6e5f" stroke-width="2" />
+<text x="971" y="535" font-size="14" fill="#1f2933" font-weight="600" text-anchor="middle">Study</text>
+<text x="971" y="607" font-size="13" fill="#0b6e5f" font-weight="700" text-anchor="middle">open</text>
+<rect x="1008" y="547" width="54" height="107" rx="2" fill="#e9ecef" stroke="#5b6673" stroke-width="2" />
+<text x="1035" y="535" font-size="14" fill="#1f2933" font-weight="600" text-anchor="middle">Safe</text>
+<text x="1035" y="607" font-size="13" fill="#5b6673" font-weight="700" text-anchor="middle">locked</text>
+<rect x="1072" y="547" width="54" height="107" rx="2" fill="#e9ecef" stroke="#5b6673" stroke-width="2" />
+<text x="1099" y="535" font-size="14" fill="#1f2933" font-weight="600" text-anchor="middle">Office</text>
+<text x="1099" y="607" font-size="13" fill="#5b6673" font-weight="700" text-anchor="middle">locked</text>
+<text x="1035" y="682" font-size="15" fill="#0b6e5f" font-weight="700" text-anchor="middle">The guard checks every pass</text>
+<path d="M40 372L1160 372" stroke="#5b6673" stroke-width="1" fill="none"  />
+</svg>

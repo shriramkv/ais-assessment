@@ -1,0 +1,28 @@
+rank,agent,field,closes_gate,points,priority,action
+1,contract-reviewer,logging,True,15.0,30.0,"Log subject, actor chain, action and decision to tamper-evident storage"
+2,legacy-rpa-bot,logging,True,15.0,25.5,"Log subject, actor chain, action and decision to tamper-evident storage"
+3,legacy-rpa-bot,ownership,True,15.0,25.5,Assign a named owner and a backup; disable the agent if nobody claims it
+4,payroll-assistant,rotation,True,10.0,20.0,"Automate rotation, at least daily"
+5,legacy-rpa-bot,rotation,True,10.0,17.0,"Automate rotation, at least daily"
+6,legacy-rpa-bot,scope_breadth,False,25.0,42.5,Remove unused and privileged scopes; issue per-task scopes by token exchange
+7,payroll-assistant,scope_breadth,False,16.7,33.4,Remove unused and privileged scopes; issue per-task scopes by token exchange
+8,payroll-assistant,credential_age,False,15.0,30.0,"Replace the credential now with a short-lived, sender-constrained one"
+9,invoice-matcher,credential_age,False,15.0,25.5,"Replace the credential now with a short-lived, sender-constrained one"
+10,legacy-rpa-bot,credential_age,False,15.0,25.5,"Replace the credential now with a short-lived, sender-constrained one"
+11,marketing-writer,credential_age,False,15.0,15.0,"Replace the credential now with a short-lived, sender-constrained one"
+12,payroll-assistant,logging,False,7.5,15.0,"Log subject, actor chain, action and decision to tamper-evident storage"
+13,tool-agent,scope_breadth,False,8.3,14.2,Remove unused and privileged scopes; issue per-task scopes by token exchange
+14,tool-agent,logging,False,7.5,12.8,"Log subject, actor chain, action and decision to tamper-evident storage"
+15,tool-agent,credential_age,False,5.5,9.4,"Replace the credential now with a short-lived, sender-constrained one"
+16,payroll-assistant,ownership,False,4.5,9.0,Assign a named owner and a backup; disable the agent if nobody claims it
+17,invoice-matcher,rotation,False,5.0,8.5,"Automate rotation, at least daily"
+18,invoice-matcher,scope_breadth,False,5.0,8.5,Remove unused and privileged scopes; issue per-task scopes by token exchange
+19,invoice-matcher,ownership,False,4.5,7.6,Assign a named owner and a backup; disable the agent if nobody claims it
+20,tool-agent,ownership,False,4.5,7.6,Assign a named owner and a backup; disable the agent if nobody claims it
+21,marketing-writer,logging,False,7.5,7.5,"Log subject, actor chain, action and decision to tamper-evident storage"
+22,marketing-writer,rotation,False,7.5,7.5,"Automate rotation, at least daily"
+23,contract-reviewer,rotation,False,2.5,5.0,"Automate rotation, at least daily"
+24,marketing-writer,scope_breadth,False,5.0,5.0,Remove unused and privileged scopes; issue per-task scopes by token exchange
+25,marketing-writer,ownership,False,4.5,4.5,Assign a named owner and a backup; disable the agent if nobody claims it
+26,tool-agent,rotation,False,2.5,4.2,"Automate rotation, at least daily"
+27,contract-reviewer,credential_age,False,1.3,2.7,"Replace the credential now with a short-lived, sender-constrained one"

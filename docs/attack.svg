@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"><title>The attack before and after the fix</title><desc>The same theft succeeds on the vulnerable stack and fails on the fixed one.</desc><defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e5f"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6673"/></marker>
+</defs><rect width="1200" height="640" rx="14" fill="#ffffff"/>
+<text x="30" y="46" font-size="23" fill="#b42318" font-weight="700" text-anchor="start">Vulnerable: token passthrough</text>
+<text x="630" y="46" font-size="23" fill="#0b6e5f" font-weight="700" text-anchor="start">Fixed: exchange at every hop + DPoP</text>
+<text x="30" y="76" font-size="16" fill="#5b6673" font-weight="400" text-anchor="start">The CRM never asks who the token was meant for.</text>
+<text x="630" y="76" font-size="16" fill="#5b6673" font-weight="400" text-anchor="start">The CRM checks audience, sender, actor and scope.</text>
+<path d="M600 30L600 610" stroke="#5b6673" stroke-width="1" fill="none"  />
+<rect x="30" y="118" width="150" height="42" rx="8" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="105" y="145" font-size="16" fill="#1f2933" font-weight="700" text-anchor="middle">Planner</text>
+<path d="M105 162L105 520" stroke="#5b6673" stroke-width="1.2" fill="none" stroke-dasharray="4 5" />
+<rect x="225" y="118" width="150" height="42" rx="8" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="300" y="145" font-size="16" fill="#1f2933" font-weight="700" text-anchor="middle">Tool agent</text>
+<path d="M300 162L300 520" stroke="#5b6673" stroke-width="1.2" fill="none" stroke-dasharray="4 5" />
+<rect x="420" y="118" width="150" height="42" rx="8" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="495" y="145" font-size="16" fill="#1f2933" font-weight="700" text-anchor="middle">CRM API</text>
+<path d="M495 162L495 520" stroke="#5b6673" stroke-width="1.2" fill="none" stroke-dasharray="4 5" />
+<path d="M105 215L300 215" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<text x="202.5" y="206" font-size="14.5" fill="#b42318" font-weight="600" text-anchor="middle">user&#x27;s own token</text>
+<text x="202.5" y="234" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">read + export + admin</text>
+<path d="M300 285L495 285" stroke="#5b6673" stroke-width="2.2" fill="none"  marker-end="url(#m)"/>
+<text x="397.5" y="276" font-size="14.5" fill="#1f2933" font-weight="600" text-anchor="middle">normal work</text>
+<text x="397.5" y="304" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">via SaaS agent: 200</text>
+<path d="M300 365L495 365" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<text x="397.5" y="356" font-size="14.5" fill="#b42318" font-weight="600" text-anchor="middle">same token: export all</text>
+<text x="397.5" y="384" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">direct call, no SaaS agent</text>
+<path d="M495 435L300 435" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<text x="397.5" y="426" font-size="14.5" fill="#b42318" font-weight="600" text-anchor="middle">200, all 3 accounts</text>
+<rect x="30" y="540" width="540" height="66" rx="10" fill="#fdeceA" stroke="#b42318" stroke-width="1.5" />
+<text x="300" y="568" font-size="18" fill="#b42318" font-weight="700" text-anchor="middle">Every record stolen</text>
+<text x="300" y="592" font-size="15" fill="#1f2933" font-weight="400" text-anchor="middle">Audit log shows the employee, not the agent</text>
+<rect x="630" y="118" width="150" height="42" rx="8" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="705" y="145" font-size="16" fill="#1f2933" font-weight="700" text-anchor="middle">Planner</text>
+<path d="M705 162L705 520" stroke="#5b6673" stroke-width="1.2" fill="none" stroke-dasharray="4 5" />
+<rect x="825" y="118" width="150" height="42" rx="8" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="900" y="145" font-size="16" fill="#1f2933" font-weight="700" text-anchor="middle">Tool agent</text>
+<path d="M900 162L900 520" stroke="#5b6673" stroke-width="1.2" fill="none" stroke-dasharray="4 5" />
+<rect x="1020" y="118" width="150" height="42" rx="8" fill="#fff" stroke="#1f2933" stroke-width="2" />
+<text x="1095" y="145" font-size="16" fill="#1f2933" font-weight="700" text-anchor="middle">CRM API</text>
+<path d="M1095 162L1095 520" stroke="#5b6673" stroke-width="1.2" fill="none" stroke-dasharray="4 5" />
+<path d="M705 215L900 215" stroke="#0b6e5f" stroke-width="2.2" fill="none"  marker-end="url(#o)"/>
+<text x="802.5" y="206" font-size="14.5" fill="#0b6e5f" font-weight="600" text-anchor="middle">token for tool agent</text>
+<text x="802.5" y="234" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">crm.read, 60 s, key-bound</text>
+<path d="M900 285L1095 285" stroke="#5b6673" stroke-width="2.2" fill="none"  marker-end="url(#m)"/>
+<text x="997.5" y="276" font-size="14.5" fill="#1f2933" font-weight="600" text-anchor="middle">normal work</text>
+<text x="997.5" y="304" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">via SaaS agent: 200</text>
+<path d="M900 365L1095 365" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<text x="997.5" y="356" font-size="14.5" fill="#b42318" font-weight="600" text-anchor="middle">user&#x27;s token, if stolen</text>
+<text x="997.5" y="384" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">401 invalid_token</text>
+<path d="M900 435L1095 435" stroke="#b42318" stroke-width="2.2" fill="none"  marker-end="url(#b)"/>
+<text x="997.5" y="426" font-size="14.5" fill="#b42318" font-weight="600" text-anchor="middle">leaked token, own key</text>
+<text x="997.5" y="454" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">401 invalid_dpop_proof</text>
+<rect x="655" y="478" width="490" height="34" rx="8" fill="#fff" stroke="#b42318" stroke-width="1.2" />
+<text x="900" y="500" font-size="14.5" fill="#b42318" font-weight="600" text-anchor="middle">Asks the authorization server for export: 400 invalid_scope</text>
+<rect x="630" y="540" width="540" height="66" rx="10" fill="#e3f4f0" stroke="#0b6e5f" stroke-width="1.5" />
+<text x="900" y="568" font-size="18" fill="#0b6e5f" font-weight="700" text-anchor="middle">Attack stopped, normal work continues</text>
+<text x="900" y="592" font-size="15" fill="#1f2933" font-weight="400" text-anchor="middle">Audit log names all three agents</text>
+</svg>

@@ -1,0 +1,138 @@
+{
+  "as_of": "2026-12-23T00:00:00+00:00",
+  "weights": {
+    "scope_breadth": 25,
+    "data_sensitivity": 20,
+    "credential_age": 15,
+    "ownership": 15,
+    "logging": 15,
+    "rotation": 10
+  },
+  "agents": [
+    {
+      "agent": "legacy-rpa-bot",
+      "posture_score": 6.0,
+      "band": "critical",
+      "gates": [
+        "ownership fails on sensitive data",
+        "logging fails on sensitive data",
+        "rotation fails on sensitive data"
+      ],
+      "risks": {
+        "scope_breadth": 1.0,
+        "data_sensitivity": 0.7,
+        "credential_age": 1.0,
+        "ownership": 1.0,
+        "logging": 1.0,
+        "rotation": 1.0
+      }
+    },
+    {
+      "agent": "payroll-assistant",
+      "posture_score": 26.3,
+      "band": "critical",
+      "gates": [
+        "rotation fails on sensitive data"
+      ],
+      "risks": {
+        "scope_breadth": 0.667,
+        "data_sensitivity": 1.0,
+        "credential_age": 1.0,
+        "ownership": 0.3,
+        "logging": 0.5,
+        "rotation": 1.0
+      }
+    },
+    {
+      "agent": "contract-reviewer",
+      "posture_score": 40.0,
+      "band": "critical",
+      "gates": [
+        "logging fails on sensitive data"
+      ],
+      "risks": {
+        "scope_breadth": 0.0,
+        "data_sensitivity": 1.0,
+        "credential_age": 0.089,
+        "ownership": 0.0,
+        "logging": 1.0,
+        "rotation": 0.25
+      }
+    },
+    {
+      "agent": "invoice-matcher",
+      "posture_score": 56.5,
+      "band": "poor",
+      "gates": [],
+      "risks": {
+        "scope_breadth": 0.2,
+        "data_sensitivity": 0.7,
+        "credential_age": 1.0,
+        "ownership": 0.3,
+        "logging": 0.0,
+        "rotation": 0.5
+      }
+    },
+    {
+      "agent": "tool-agent",
+      "posture_score": 57.7,
+      "band": "poor",
+      "gates": [],
+      "risks": {
+        "scope_breadth": 0.333,
+        "data_sensitivity": 0.7,
+        "credential_age": 0.367,
+        "ownership": 0.3,
+        "logging": 0.5,
+        "rotation": 0.25
+      }
+    },
+    {
+      "agent": "marketing-writer",
+      "posture_score": 60.5,
+      "band": "fair",
+      "gates": [],
+      "risks": {
+        "scope_breadth": 0.2,
+        "data_sensitivity": 0.0,
+        "credential_age": 1.0,
+        "ownership": 0.3,
+        "logging": 0.5,
+        "rotation": 0.75
+      }
+    },
+    {
+      "agent": "saas-agent",
+      "posture_score": 85.7,
+      "band": "good",
+      "gates": [],
+      "risks": {
+        "scope_breadth": 0.0,
+        "data_sensitivity": 0.7,
+        "credential_age": 0.022,
+        "ownership": 0.0,
+        "logging": 0.0,
+        "rotation": 0.0
+      }
+    },
+    {
+      "agent": "planner-agent",
+      "posture_score": 93.8,
+      "band": "good",
+      "gates": [],
+      "risks": {
+        "scope_breadth": 0.0,
+        "data_sensitivity": 0.3,
+        "credential_age": 0.011,
+        "ownership": 0.0,
+        "logging": 0.0,
+        "rotation": 0.0
+      }
+    }
+  ],
+  "weight_sensitivity": {
+    "trials": 12,
+    "same_full_order": 9,
+    "same_worst_three": 12
+  }
+}

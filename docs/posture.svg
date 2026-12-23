@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"><title>Posture scores of the sample agents</title><desc>legacy-rpa-bot 6.0; payroll-assistant 26.3; contract-reviewer 40.0; invoice-matcher 56.5; tool-agent 57.7; marketing-writer 60.5; saas-agent 85.7; planner-agent 93.8</desc><defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e5f"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6673"/></marker>
+</defs><rect width="1200" height="560" rx="14" fill="#ffffff"/>
+<text x="40" y="46" font-size="24" fill="#1f2933" font-weight="700" text-anchor="start">Three of the eight sample agents need action now</text>
+<text x="40" y="73" font-size="16" fill="#5b6673" font-weight="400" text-anchor="start">Posture score out of 100, higher is better. Scores from data/sample_aibom.json.</text>
+<path d="M240.0 130L240.0 520" stroke="#5b6673" stroke-width="1.4" fill="none"  />
+<text x="240.0" y="542" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">0</text>
+<path d="M464.0 130L464.0 520" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="464.0" y="542" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">40</text>
+<path d="M576.0 130L576.0 520" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="576.0" y="542" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">60</text>
+<path d="M688.0 130L688.0 520" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="688.0" y="542" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">80</text>
+<path d="M800.0 130L800.0 520" stroke="#5b6673" stroke-width="0.7" fill="none"  />
+<text x="800.0" y="542" font-size="13" fill="#5b6673" font-weight="400" text-anchor="middle">100</text>
+<text x="352.0" y="120" font-size="14" fill="#5b6673" font-weight="600" text-anchor="middle">critical</text>
+<text x="520.0" y="120" font-size="14" fill="#5b6673" font-weight="600" text-anchor="middle">poor</text>
+<text x="632.0" y="120" font-size="14" fill="#5b6673" font-weight="600" text-anchor="middle">fair</text>
+<text x="744.0" y="120" font-size="14" fill="#5b6673" font-weight="600" text-anchor="middle">good</text>
+<text x="840" y="120" font-size="14" fill="#5b6673" font-weight="600" text-anchor="start">Control missing on sensitive data</text>
+<text x="226" y="160" font-size="16" fill="#1f2933" font-weight="600" text-anchor="end">legacy-rpa-bot</text>
+<path d="M240 144H269.6a4 4 0 0 1 4 4V160a4 4 0 0 1 -4 4H240z" fill="#2a78d6"/>
+<rect x="278.6" y="145" width="42" height="19" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="282.6" y="160" font-size="15" fill="#1f2933" font-weight="700" text-anchor="start">6.0</text>
+<text x="840" y="160" font-size="15" fill="#1f2933" font-weight="600" text-anchor="start">⚠ no owner, logging, rotation</text>
+<text x="226" y="207" font-size="16" fill="#1f2933" font-weight="600" text-anchor="end">payroll-assistant</text>
+<path d="M240 191H383.28a4 4 0 0 1 4 4V207a4 4 0 0 1 -4 4H240z" fill="#2a78d6"/>
+<rect x="392.28" y="192" width="42" height="19" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="396.28" y="207" font-size="15" fill="#1f2933" font-weight="700" text-anchor="start">26.3</text>
+<text x="840" y="207" font-size="15" fill="#1f2933" font-weight="600" text-anchor="start">⚠ no rotation</text>
+<text x="226" y="254" font-size="16" fill="#1f2933" font-weight="600" text-anchor="end">contract-reviewer</text>
+<path d="M240 238H460.0a4 4 0 0 1 4 4V254a4 4 0 0 1 -4 4H240z" fill="#2a78d6"/>
+<rect x="469.0" y="239" width="42" height="19" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="473.0" y="254" font-size="15" fill="#1f2933" font-weight="700" text-anchor="start">40.0</text>
+<text x="840" y="254" font-size="15" fill="#1f2933" font-weight="600" text-anchor="start">⚠ no logging</text>
+<text x="226" y="301" font-size="16" fill="#1f2933" font-weight="600" text-anchor="end">invoice-matcher</text>
+<path d="M240 285H552.4a4 4 0 0 1 4 4V301a4 4 0 0 1 -4 4H240z" fill="#2a78d6"/>
+<rect x="561.4" y="286" width="42" height="19" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="565.4" y="301" font-size="15" fill="#1f2933" font-weight="700" text-anchor="start">56.5</text>
+<text x="226" y="348" font-size="16" fill="#1f2933" font-weight="600" text-anchor="end">tool-agent</text>
+<path d="M240 332H559.12a4 4 0 0 1 4 4V348a4 4 0 0 1 -4 4H240z" fill="#2a78d6"/>
+<rect x="568.12" y="333" width="42" height="19" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="572.12" y="348" font-size="15" fill="#1f2933" font-weight="700" text-anchor="start">57.7</text>
+<text x="226" y="395" font-size="16" fill="#1f2933" font-weight="600" text-anchor="end">marketing-writer</text>
+<path d="M240 379H574.8a4 4 0 0 1 4 4V395a4 4 0 0 1 -4 4H240z" fill="#2a78d6"/>
+<rect x="583.8" y="380" width="42" height="19" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="587.8" y="395" font-size="15" fill="#1f2933" font-weight="700" text-anchor="start">60.5</text>
+<text x="226" y="442" font-size="16" fill="#1f2933" font-weight="600" text-anchor="end">saas-agent</text>
+<path d="M240 426H715.9200000000001a4 4 0 0 1 4 4V442a4 4 0 0 1 -4 4H240z" fill="#2a78d6"/>
+<rect x="724.9200000000001" y="427" width="42" height="19" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="728.9200000000001" y="442" font-size="15" fill="#1f2933" font-weight="700" text-anchor="start">85.7</text>
+<text x="226" y="489" font-size="16" fill="#1f2933" font-weight="600" text-anchor="end">planner-agent</text>
+<path d="M240 473H761.28a4 4 0 0 1 4 4V489a4 4 0 0 1 -4 4H240z" fill="#2a78d6"/>
+<rect x="770.28" y="474" width="42" height="19" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="774.28" y="489" font-size="15" fill="#1f2933" font-weight="700" text-anchor="start">93.8</text>
+</svg>
