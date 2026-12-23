@@ -17,9 +17,9 @@ the fix, and then attacks the fix to prove that it holds.
 make run          # or: python3 run.py
 ```
 
-**Prefer to click through it?** Open [docs/demo.html](docs/demo.html) in a browser after cloning. It tells the
-story in nine short scenes, lets you try eight attacks yourself, and works offline. It replays recorded
-results, while `make run` produces them live. GitHub shows HTML files as source, so open it locally.
+**Prefer to click through it?** [Open the interactive story](https://shriramkv.github.io/ais-assessment/demo.html).
+It has nine short scenes and lets you try eight attacks yourself. It replays recorded results, while
+`make run` produces them live. To view it offline, open `docs/demo.html` from your copy.
 
 ![Before, one master key is handed from person to person and opens every room. After, each person gets a separate pass and only one room opens.](docs/story.svg)
 
